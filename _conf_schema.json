@@ -1,0 +1,11 @@
+{
+    "type": "object",
+    "properties": {
+        "learning_threshold": {
+            "type": "integer",
+            "title": "学习阈值 (Learning Threshold)",
+            "description": "收集多少条群聊消息后触发一次性格进化（测试建议 10，生产建议 50-100）",
+            "default": 50
+        }
+    }
+}
